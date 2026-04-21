@@ -1,0 +1,628 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.clr {
+    clear: both;
+}
+
+::selection {
+    background-color: #B4F625;
+}
+
+button {
+    border: none;
+}
+
+.start {
+    background-image: linear-gradient(rgba(28, 68, 75, 0.8), rgba(29, 74, 81, 0.8)),
+        url(../img/imgi_47_2151264503-2-min.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    border-bottom-right-radius: 100px;
+    border-bottom-left-radius: 100px;
+}
+
+.start .container {
+    width: 90%;
+    margin: auto 5%;
+}
+
+.start .container .nav img {
+    padding: 10px 0px;
+}
+
+.start .container .nav ul {
+    list-style: none;
+    float: right;
+}
+
+.start .container .nav ul li {
+    float: left;
+    padding: 20px 10px;
+}
+
+.start .container .nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+.start .container .nav ul li a:hover {
+    text-decoration: underline #B4F625;
+    color: #B4F625;
+}
+
+.start .container .nav ul button,
+.start .container .description .btn1 {
+    background-color: #B4F625;
+    color: #063231;
+    font-size: medium;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    padding: 15px 35px;
+    margin: 12px;
+}
+
+/******************************/
+.start .container .description {
+    margin: 150px 0px;
+    text-align: center;
+}
+
+.start .container .description p {
+    color: white;
+    font-size: 18px;
+}
+
+.start .container .description .des {
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 8px 20px;
+    border-radius: 20px;
+    width: 300px;
+    margin: auto;
+    /* بعد  ما اديت العرض الكلام بقى ناحية الشمال و اتظبط بعد السطر ا*/
+    /* text-shadow: 0 0 10px rgba(255,255,255,1); */
+}
+
+.start .container .description h1 {
+    color: white;
+    font-size: 13vh;
+    margin-bottom: 15px;
+}
+
+.start .container .description .btn2 {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-size: medium;
+    border: 0.4px rgb(255, 255, 255);
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    padding: 15px 35px;
+    margin: 12px;
+}
+
+/************************************************************************/
+.pros {
+    margin: 30px 0px;
+    background-color: white;
+    width: 85%;
+    margin-inline: auto;
+    position: relative;
+    bottom: 50px;
+    padding: 30px 10px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pros .container {
+    width: 90%;
+    margin: auto 5%;
+}
+
+.pros .container .pro {
+    width: calc(100%/3);
+    float: left;
+    padding: 0px 20px;
+}
+
+/*******************************************************************************/
+.about {
+    width: 100%;
+    height: 100vh;
+}
+
+.about .container {
+    width: 90%;
+    margin: auto;
+}
+
+
+.about .container .imgg {
+    background-image: url(../img/imgi_2_About-Img-1.png);
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    border-radius: 10px;
+    position: relative;
+}
+
+.about .container .imgg img {
+    border-radius: 10px;
+    position: absolute;
+    top: 300px;
+    right: -40px;
+}
+
+.about .container .imgg,
+.about .container .text {
+    width: calc(100%/2);
+    float: left;
+    padding: 0px 60px;
+}
+
+.about .container .text h6 {
+    color: #063231;
+    font-size: larger;
+}
+
+.about .container .text h2 {
+    color: #063231;
+    font-size: 8vh;
+}
+
+.about .container .text ul,
+.about .container .text p {
+    color: rgb(45, 50, 51);
+    font-size: 17px;
+    line-height: 25px;
+}
+
+.about .container .text ul {
+    list-style: none;
+}
+
+.about .container .text i {
+    color: #063231;
+}
+
+/*********************************************************************************/
+.services {
+    width: 100%;
+    height: 170vh;
+    background-color: #cecfcf;
+}
+
+.services .container {
+    width: 90%;
+    margin: auto;
+}
+
+.services .container .cards .service {
+    width: calc(100%/3);
+    float: left;
+    position: relative;
+}
+
+.services .container h5,
+.services .container h1 {
+    text-align: center;
+    color: #063231;
+    padding: 50px;
+}
+
+.services .container .cards .service img {
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 120px;
+    border-bottom-left-radius: 120px;
+}
+
+
+.services .container .cards .service .layer {
+    width: 80%;
+    background-color: white;
+    height: 55vh;
+    border-radius: 40px;
+    position: absolute;
+    top: 350px;
+    left: 30px;
+}
+
+.services .container .cards .service .layer i {
+    color: #063231;
+    font-size: 45px;
+    text-align: center;
+    padding: 40px 130px 20px;
+}
+
+.services .container .cards .service .layer h2 {
+    color: #063231;
+    font-size: 6vh;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.services .container .cards .service .layer p {
+    color: #434c4c;
+    text-align: center;
+    font-size: 18px;
+    line-height: 25px;
+    padding: 0px 30px 15px;
+}
+
+.services .container .cards .service .layer a {
+    color: #063231;
+    text-align: center;
+    font-size: 18px;
+    padding: 0px 90px;
+}
+
+/*********************************************************************************/
+.projects {
+    width: 100%;
+    /* height: 170vh; */
+}
+
+.projects .container {
+    width: 90%;
+    margin: auto;
+}
+
+.projects .container .text .t {
+    width: 50%;
+    float: left;
+    padding: 50px;
+}
+
+.projects .container .text .t h5 {
+    color: #063231;
+}
+
+.projects .container .text h2 {
+    font-size: 6vh;
+    color: #063231;
+    padding: 30px 0px;
+}
+
+.projects .container .text .t p {
+    color: #434c4c;
+    padding: 30px 0px;
+}
+
+.projects .container .text .t button,
+.ad .container .part button {
+    background-color: #B4F625;
+    color: #063231;
+    font-size: medium;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    padding: 15px 35px;
+}
+
+.projects .container .imgs img {
+    border-radius: 40px;
+    padding: 0px 5px 20px;
+}
+
+/**********************************************************************************************/
+.ad {
+    width: 100%;
+    height: 40vh;
+    background-image: linear-gradient(rgba(53, 66, 69, 0.8), rgba(53, 67, 69, 0.8)),
+        url(../img/imgi_47_2151264503-2-min.jpg);
+}
+
+.ad .container,
+.rates .container {
+    width: 90%;
+    margin: auto;
+}
+
+.ad .container .part {
+    width: 50%;
+    float: left;
+}
+
+.ad .container .part h2 {
+    font-size: 6vh;
+    color: white;
+    padding: 70px 0px 30px;
+}
+
+.ad .container .part h5 {
+    color: white;
+    font-size: 16px;
+    font-weight: 130;
+}
+
+.ad .container .part button {
+    margin: 100px 0px 0px 350px;
+}
+
+/**********************************************************************************************/
+.rates,
+.why {
+    width: 100%;
+    height: 100vh;
+    background-color: #e6e6e6;
+}
+
+.rates .container h5,
+.rates .container h1 {
+    text-align: center;
+    color: #063231;
+    padding: 5px 0px 30px;
+}
+
+.rates .container .cards .rate {
+    width: 31%;
+    display: inline-block;
+    height: 350px;
+    background-color: white;
+    margin: 0px 5px;
+    border-radius: 40px 40px 30px;
+}
+
+.rates .container .cards .rate .stars {
+    padding: 40px;
+}
+
+.rates .container .cards .rate .stars i {
+    color: gold;
+}
+
+.rates .container .cards .rate h3,
+.rates .container .cards .rate p {
+    color: #063231;
+    padding: 0px 20px;
+    line-height: 26px;
+}
+
+.rates .container .cards .rate .cst {
+    width: 50%;
+    padding: 15px;
+}
+
+/***********************************************************************************************************/
+
+.relations {
+    width: 100%;
+    /* height: 100vh; */
+}
+
+.relations .container,
+.why .container {
+    width: 90%;
+    margin: auto;
+}
+
+.relations .container .text,
+.relations .container .images {
+    width: 50%;
+    float: left;
+}
+
+.relations .container .text table {
+    height: 100%;
+    width: 100%;
+}
+
+.relations .container .text table tr td h5,
+.why .container .text h5,
+.footerr .container .card .left h6 {
+    color: #063231;
+    font-size: larger;
+}
+
+.relations .container .text table tr td h1,
+.why .container .text h1,
+.footerr .container .card .left h1 {
+    color: #063231;
+    font-size: xxx-large;
+}
+
+.relations .container .text table tr td p,
+.why .container .text p,
+.footerr .container .card .right p {
+    color: #434c4c;
+    line-height: 24px;
+}
+
+.relations .container .text table .last td h5 {
+    color: #063231;
+    font-size: xxx-large;
+}
+
+.relations .container .text table .last td h6 {
+    color: #063231;
+    font-size: x-large;
+}
+
+.relations .container .text table .last td .line {
+    width: 90%;
+    height: 1px;
+    background-color: #ccc;
+    margin-top: 20px;
+}
+
+.relations .container .images {
+    position: relative;
+}
+
+.relations .container .images img {
+    width: 80%;
+    border-radius: 40px;
+    margin: 15px 90px;
+}
+
+.relations .container .images .box {
+    width: 180px;
+    height: 130px;
+    background-color: #CBFF54;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 70px;
+    left: 10px;
+}
+
+.relations .container .images .box h2 {
+    color: #063231;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.relations .container .logos img {
+    padding: 30px;
+}
+
+/*****************************************************************************************/
+.why .container .text,
+.why .container .cards {
+    width: 40%;
+    float: left;
+    margin: 50px;
+}
+
+.why .container .cards .level {
+    width: 50%;
+    float: left;
+}
+
+.why .container .cards .level .card {
+    width: 90%;
+    height: 210px;
+    background-color: white;
+    border-radius: 40px 40px 30px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.why .container .cards .level .card i {
+    background-color: #063231;
+    color: #B4F625;
+    border-radius: 50px;
+    font-size: xx-large;
+}
+
+.why .container .cards .level .card h3 {
+    padding: 10px;
+    color: #063231;
+}
+
+.why .container .cards .level .card p {
+    color: #849090;
+}
+
+/***************************************************************************************************/
+
+.footerr {
+    width: 100%;
+    height: 100vh;
+    background-color: #033231;
+}
+
+.footerr .container {
+    width: 90%;
+    margin: auto;
+}
+
+.footerr .container .card {
+    height: 35vh;
+    background-color: #CBFF54;
+    border-radius: 40px;
+}
+
+.footerr .container .card .left,
+.footerr .container .card .right {
+    width: 50%;
+    float: left;
+    padding: 50px;
+}
+
+.footerr .container .card .right button {
+    background-color: #033231;
+    color: #CBFF54;
+    font-size: medium;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    padding: 15px 40px;
+    margin: 12px;
+}
+
+.footerr .container .columns {
+    width: 100%;
+}
+
+.footerr .container .columns .brief,
+.footerr .container .columns .company,
+.footerr .container .columns .support,
+.footerr .container .columns .contact {
+    width: 24.5%;
+    float: left;
+    color: rgb(206, 203, 203);
+}
+
+.footerr .container .columns .brief {
+    line-height: 26px;
+    padding: 0px 10px;
+}
+
+.footerr .container .columns .company a,
+.footerr .container .columns .support a {
+    text-decoration: none;
+    color: rgb(206, 203, 203);
+    display: block;
+    padding: 7px;
+}
+
+.footerr .container .columns .company h5,
+.footerr .container .columns .support h5,
+.footerr .container .columns .contact h5 {
+    font-size: large;
+    color: white;
+}
+
+.footerr .container .columns .contact i {
+    width: 40px;
+    height: 40px;
+    background-color: #B4F625;
+    color: #033231;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+}
+
+.footerr .container .columns .contact p {
+    color: white;
+}
+
+.footerr .container .columns .contact .in {
+    margin-left: 40px;
+    color: #bac7c7;
+}
+
+.footerr .line {
+    margin: 50px auto 10px;
+    width: 90%;
+    height: 1px;
+    background-color: #ccc;
+    text-align: center;
+}
+
+.footerr .copyright{
+    color: #849090;
+    margin: 0px 65px;
+}
